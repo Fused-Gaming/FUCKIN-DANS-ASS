@@ -19,6 +19,8 @@ DexScreener search for symbol `PAMP` on Solana returned eight distinct mints. Na
 
 The operator should confirm the correct mint. Every figure above is a snapshot from DexScreener and will change.
 
+**Operator-supplied mint.** Later the operator supplied `FkJDv75u37igkb7safRWV5qS4cpwrTQfpuiRiihepump` as a $PAMP mint. Its on-chain profile is recorded in `candidate_tokens` and `token_profile` (decimals 6, supply about 999,950,224.07, mint and freeze authority revoked). At retrieval it listed no DEX pairs on DexScreener. Its top holders were not retrieved because the public RPC throttled the query. It is not yet linked to the named individuals or to the primary mint.
+
 ## 3. On-chain facts for the primary mint (read from Solana RPC)
 
 - **Decimals** 6; **supply** 965,596,928.868649.
